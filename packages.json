@@ -1,12 +1,4 @@
 [
-  {
-    "package": "lidarHD",
-    "url": "https://forge.inrae.fr/lidar/lidarHD.git"
-  },
-  {
-    "package": "RADIS",
-    "url": "https://forge.inrae.fr/umr-g-eau/radis.git"
-  },
     {
     "package": "datalift",
     "url": "https://forge.inrae.fr/fabrice.vinatier/datalift.git"
